@@ -22,7 +22,7 @@ pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 如何运行:
 1.确保已安装上述所有库。
 2.在您的终端（Terminal 或 命令行）中，cd 到本 Python 脚本所在的目录。
-3.运行以下命令：streamlit run AHP_Tool.py
+3.运行以下命令：streamlit run app.py
 4.Streamlit 会自动在您的浏览器中打开一个本地网页 (通常是 http://localhost:8501)，您可以开始使用本工具。
 
 使用流程:
